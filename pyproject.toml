@@ -16,7 +16,7 @@ dependencies = [
     "constructs==10.8.1",
     "faker==40.1.2",
     "pandas==3.0.0",
-    "pyarrow==24.0.0",
+    "pyarrow==26.0.1",
     "python-dotenv==1.2.2",
 ]
 
